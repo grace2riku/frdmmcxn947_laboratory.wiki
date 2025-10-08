@@ -26,3 +26,6 @@ RGB LEDを点灯するコードを実装する
 
 
 # 動作確認環境
+* Host PC : macOS Ventura 13.7.8
+* MCUXpresso IDE v25.6 [Build 136][2005-06-27]
+* SDK_2.x_FRDM-MCXN947 SDK Version 25.09.00
