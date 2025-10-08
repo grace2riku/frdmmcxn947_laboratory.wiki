@@ -20,6 +20,9 @@ OKボタン押下でコード生成する。
 
 
 ## 生成コードを反映
+RGB LEDを点灯するコードを実装する
+
+実装内容は[こちらのコミットログ](https://github.com/grace2riku/frdmmcxn947_laboratory/commit/3b4ef87f5134cdb434b993cb05a93754495fa9ce)を参照のこと
 
 
 # 動作確認環境
